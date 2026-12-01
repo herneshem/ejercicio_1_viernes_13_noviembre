@@ -1,0 +1,6 @@
+CREATE DEFINER=`root`@`localhost` FUNCTION `calcular_edad`(fecha DATE) RETURNS int
+    DETERMINISTIC
+BEGIN
+ RETURN TIMESTAMPDIFF(YEAR, fecha, CURDATE());
+RETURN 1;
+END
